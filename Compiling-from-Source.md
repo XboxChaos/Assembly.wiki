@@ -7,6 +7,7 @@ In order to compile Assembly from source, you will need the following:
 
 ### Registering XDevkit.dll with Visual Studio
 Once you acquire XDevkit.dll from the Xbox 360 SDK, you will need to add it to the XBDMCommunicator project:
+
 1. Find the "XBDMCommunicator" project in the Solution Explorer and expand it.
 
 2. Right-click on the "References" folder and select "Add Reference..."
