@@ -4,7 +4,7 @@ Many Halo modding guides are not pinned to the top of forums. This makes them di
 
 * Basic tag injection tutorial:
 
-⋅⋅⋅https://www.xboxchaos.com/topic/3938-basic-tag-injection-tutorial/#comment-30825
+   https://www.xboxchaos.com/topic/3938-basic-tag-injection-tutorial/#comment-30825
 
 * Halo Reach MCC Campaign/Firefight Map Conversions:
 
