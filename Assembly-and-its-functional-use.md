@@ -7,6 +7,8 @@ Tags and imported tags cannot be deleted or removed. Doing so would:
 
 The most important tag in Assembly is the Scenario (.scnr) tag. This tag contains the placement of objects, AI units, vehicles, environment (plants), and much more. It also contains the map ID and map type (singleplayer or multiplayer). This tag also contains the sandbox_palette and the Sandbox Budget. The palette is the in-game forge editor menu. Objects placed in the palette show up in-game (Campaign maps require a series of steps to enable forge mode). Much fiddling is required to make tags work in the palette. Whether an object already exists in the map or was imported.
 
+Inner and outer map names are listed in Assembly under Help > Map Names. Example, m05.map = Noble Actual.
+
 ## **Current issues in Halo Reach PC**
 
 The downloader will download the 2016 main branch. It does not work for Halo Reach PC. Make sure to click the 2019 "dev_" branch.
