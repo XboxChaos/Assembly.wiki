@@ -14,17 +14,17 @@ Inner and outer map names are listed in Assembly under Help > Map Names. Example
 ## **Important Object Types**
 This list encompasses the abbreviations for important objects or tags used in the game.
 
-Globals = matg
-Scenario = scnr
-Scenery = Scen
-Vehicle = vehi
-Weapon = weap
-Crate = bloc
-Model = hlmt
-Shader = rmsh
-Sound = snd!
-Sound Looping = lsnd
-Sound Environment = snde
+Globals = matg  
+Scenario = scnr  
+Scenery = Scen  
+Vehicle = vehi  
+Weapon = weap  
+Crate = bloc  
+Model = hlmt  
+Shader = rmsh  
+Sound = snd!  
+Sound Looping = lsnd  
+Sound Environment = snde  
 Sound Cache File = ugh! (Do not import this tag it will crash the game)
 
 
