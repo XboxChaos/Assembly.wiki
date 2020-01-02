@@ -8,32 +8,32 @@ Many Halo modding guides are not pinned to the top of forums. This makes them di
 
 * Halo Reach MCC Campaign/Firefight Map Conversions:
 
-⋅⋅⋅https://docs.google.com/document/d/1jPrxEYDgd-fxFWR7W8hfscxDogE4C4On-6yz19Kzzzc/edit#
+   https://docs.google.com/document/d/1jPrxEYDgd-fxFWR7W8hfscxDogE4C4On-6yz19Kzzzc/edit#
 
 Map to map sound injection:
 
-⋅⋅⋅https://www.xboxchaos.com/topic/4815-map-to-map-sound-injection/#comment-38478
+   https://www.xboxchaos.com/topic/4815-map-to-map-sound-injection/#comment-38478
 
 * Campaign AI weapon modding:
 
-⋅⋅⋅https://www.xboxchaos.com/topic/5507-campaign-ai-weapon-modding/
+   https://www.xboxchaos.com/topic/5507-campaign-ai-weapon-modding/
 
 * Repainting weapons:
 
-⋅⋅⋅https://www.xboxchaos.com/topic/4852-repainting-weapons-etc/
+   https://www.xboxchaos.com/topic/4852-repainting-weapons-etc/
 
 * Edit idle animations:
 
-⋅⋅⋅https://www.xboxchaos.com/topic/1940-how-to-edit-idle-animations/
+   https://www.xboxchaos.com/topic/1940-how-to-edit-idle-animations/
 
 * Squads:
 
-⋅⋅⋅https://www.xboxchaos.com/topic/5037-scnr-squads/
+   https://www.xboxchaos.com/topic/5037-scnr-squads/
 
 * First person assassinations:
 
-⋅⋅⋅https://www.xboxchaos.com/topic/5042-first-person-assassinations/
+   https://www.xboxchaos.com/topic/5042-first-person-assassinations/
 
 * Editing locales for Sandbox_Palette: (Scroll down, uses an outdated version of Assembly)
 
-⋅⋅⋅https://www.xboxchaos.com/topic/3466-expanding-forge_menus-making-forge-menus-that-dont-suck/
+   https://www.xboxchaos.com/topic/3466-expanding-forge_menus-making-forge-menus-that-dont-suck/
