@@ -37,3 +37,6 @@ Many Halo modding guides are not pinned to the top of forums. This makes them di
 * Editing locales for Sandbox_Palette: (Scroll down, uses an outdated version of Assembly)
 
    https://www.xboxchaos.com/topic/3466-expanding-forge_menus-making-forge-menus-that-dont-suck/
+
+* Editing script expressions.
+   https://www.xboxchaos.com/blogs/entry/188-understanding-blamscript-expressions-electric-boogaloo-edition/
