@@ -6,6 +6,8 @@ The most important tag in Assembly is the Scenario (.scnr) tag. This tag contain
 
 **Current issues in Halo Reach PC**
 
+The downloader will download the 2016 main branch. It does not work for Halo Reach PC. Make sure to click the 2019 "dev_" branch.
+
 Importing sounds from other maps is disabled as that feature is not yet complete. A time consuming method to adding sounds does exist. Importing vehicles such as the falcon will not come with its sound files.
 See Map to Map sound injection for more information:
 https://www.xboxchaos.com/topic/4815-map-to-map-sound-injection/#comment-38478
