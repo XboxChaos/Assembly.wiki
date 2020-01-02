@@ -7,9 +7,28 @@ Tags and imported tags cannot be deleted or removed. Doing so would:
 
 The most important tag in Assembly is the Scenario (.scnr) tag. This tag contains the placement of objects, AI units, vehicles, environment (plants), and much more. It also contains the map ID and map type (singleplayer or multiplayer). This tag also contains the sandbox_palette and the Sandbox Budget. The palette is the in-game forge editor menu. Objects placed in the palette show up in-game (Campaign maps require a series of steps to enable forge mode). Much fiddling is required to make tags work in the palette. Whether an object already exists in the map or was imported.
 
+Halo Reach uses precompiled campaign map scripts. This differed from past games where scripts were compiled at run-time. This means Halo Reach scripts cannot be edited. In-theory, scripts could be edited and then compiled but this has only been done in a limited fashion. In Assembly, Halo Reach scripts are read-only.
+
 Inner and outer map names are listed in Assembly under Help > Map Names. Example, m05.map = Noble Actual.
 
-## **Current issues in Halo Reach PC**
+## **Important Object Types**
+This list encompasses the abbreviations for important objects or tags used in the game.
+
+Globals = matg
+Scenario = scnr
+Scenery = Scen
+Vehicle = vehi
+Weapon = weap
+Crate = bloc
+Model = hlmt
+Shader = rmsh
+Sound = snd!
+Sound Looping = lsnd
+Sound Environment = snde
+Sound Cache File = ugh! (Do not import this tag it will crash the game)
+
+
+## **Current Issues in Halo Reach PC**
 
 The downloader will download the 2016 main branch. It does not work for Halo Reach PC. Make sure to click the 2019 "dev_" branch.
 
