@@ -4,7 +4,7 @@ Blocks of code or objects are organized as tags. Every weapon, vehicle, sound, a
 
 The most important tag in Assembly is the Scenario (.scnr) tag. This tag contains the placement of objects, AI units, vehicles, environment (plants), and much more. It also contains the map ID and map type (singleplayer or multiplayer). This tag also contains the sandbox_palette and the Sandbox Budget. The palette is the in-game forge editor menu. Objects placed in the palette show up in-game (Campaign maps require a series of steps to enable forge mode). Much fiddling is required to make tags work in the palette. Whether an object already exists in the map or was imported.
 
-#**Current issues in Halo Reach PC**#
+## **Current issues in Halo Reach PC**
 
 The downloader will download the 2016 main branch. It does not work for Halo Reach PC. Make sure to click the 2019 "dev_" branch.
 
@@ -15,6 +15,8 @@ https://www.xboxchaos.com/topic/4815-map-to-map-sound-injection/#comment-38478
 Some objects such as initial_spawn_point require their shaders to be deleted (removed or "nulled") or they will crash the game. For initial_spawn_point the shader does not need to be removed if its added to the game through the Scenery section. If in the sandbox_palette, and the shader has not been removed, it will crash the game.
 See basic tag injection for more information:
 https://www.xboxchaos.com/topic/3938-basic-tag-injection-tutorial/#comment-30825
+
+Please add more links to guides.
 
 To the developers: If there are any issues that users would not know (the disabling of sounds for instance) or other technical things, please just quickly list them below and I'll write them up. This will help new halo modders (Like me) get started faster. Even something simple like all the graphics are already in the map I was like "wat? That's a thing? Proper understanding of the basic inner-workings helps new modders get on track faster.
 We also need a guide for attaching objects/trailers to vehicles.
