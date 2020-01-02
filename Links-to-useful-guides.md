@@ -10,7 +10,7 @@ Many Halo modding guides are not pinned to the top of forums. This makes them di
 
    https://docs.google.com/document/d/1jPrxEYDgd-fxFWR7W8hfscxDogE4C4On-6yz19Kzzzc/edit#
 
-Map to map sound injection:
+* Map to map sound injection:
 
    https://www.xboxchaos.com/topic/4815-map-to-map-sound-injection/#comment-38478
 
