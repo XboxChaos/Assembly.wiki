@@ -1,1 +1,1 @@
-Assembly's poke feature allows users to make changes to a map live in-game. This feature works on Xbox and PC. Increasing the length of arrays or importing tags cannot be done in-game. Editing values such as coordinates allows faster editing without restarting the game.
+Assembly's poke feature allows users to make changes to a map live in-game. This feature works on Xbox and PC. Increasing the length of arrays or importing tags cannot be done while in-game. Editing values such as coordinates allows faster editing without restarting the game.
