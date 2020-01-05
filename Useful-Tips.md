@@ -1,0 +1,1 @@
+* Forge contains two sets of teleporters. The non-forge ones are likely deprecated. The forge ones should be used.
