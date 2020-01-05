@@ -19,7 +19,7 @@ Sometimes the first unknown box under Child Object is set to -1. It can be left 
 Now that the object being attached is defined, we need too define where on the vehicle it attaches to. Scroll to the top of the page and go to the model (.mode)
 ![hlmt goto model](https://user-images.githubusercontent.com/7255464/71775158-20505b80-2f39-11ea-812b-91ed2694fb00.png)
 Scroll down to Marker Groups and add an index to edit.
-![model markers](https://user-images.githubusercontent.com/7255464/71775169-4b3aaf80-2f39-11ea-8802-a58407daaafe.png)
+![model markers](https://user-images.githubusercontent.com/7255464/71775261-ebdd9f00-2f3a-11ea-935e-f3c4b7991536.png)
 Input the name from the earlier "Parent Marker" box into the "Name" box.
 Its common that Region Index and Permutation Index is set to -1. Presumably those pertain to the relevant sections in the HLMT tag. Set to -1 to be safe.
 
