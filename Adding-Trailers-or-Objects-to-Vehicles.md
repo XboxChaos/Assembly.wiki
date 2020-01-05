@@ -29,4 +29,5 @@ Next input translation values. Numbers 0-4 move the object a far. Use the Poke f
 Under "Seats" in truck_cab_large.vehi "Gunner" is selected on the driver seat to enable shooting. The object should now appear in-game.
 
 Result:
+
 ![Outcome](https://user-images.githubusercontent.com/7255464/71775281-8fc74a80-2f3b-11ea-85f5-1d7d4390cc78.png)
