@@ -31,3 +31,9 @@ Under "Seats" in truck_cab_large.vehi "Gunner" is selected on the driver seat to
 Result:
 
 ![Outcome](https://user-images.githubusercontent.com/7255464/71775281-8fc74a80-2f3b-11ea-85f5-1d7d4390cc78.png)
+
+In the Nodes section of falcon_chin_gun.mode, the falcon chin gun has been scaled up to 1.3 rather than 1.
+This results in the bullets spawning too low.
+![offset marker](https://user-images.githubusercontent.com/7255464/71775347-8db1bb80-2f3c-11ea-9c44-fac71ef5db2c.png)
+Editing the "primary_trigger" marker under Marker Groups allows the adjustment of this through the Translation Z field.
+![translation z field](https://user-images.githubusercontent.com/7255464/71775362-044eb900-2f3d-11ea-924c-9a73c9238c9f.png)
