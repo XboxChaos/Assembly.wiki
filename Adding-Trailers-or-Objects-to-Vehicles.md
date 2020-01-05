@@ -27,3 +27,6 @@ Node index chooses where on the vehicle the item goes. An index of zero would at
 
 Next input translation values. Numbers 0-4 move the object a far. Use the Poke feature to update the vehicle in-game to help decide exacting translation and rotation values to use. Rotation uses a different system than many are used to. This website is easy to convert Euler angles (XYZ) to Quaternions (IJKW). http://quat.zachbennett.com/
 Under "Seats" in truck_cab_large.vehi "Gunner" is selected on the driver seat to enable shooting. The object should now appear in-game.
+
+Result:
+![Outcome](https://user-images.githubusercontent.com/7255464/71775281-8fc74a80-2f3b-11ea-85f5-1d7d4390cc78.png)
