@@ -44,5 +44,4 @@ Please add more links to guides.
 
 **To the developers of Assembly**
 If there are any issues that users would not know (the disabling of sounds for instance) or other technical things, please just quickly list them below and I'll write them up. This will help new halo modders (Like me) get started faster. Even something simple like all the graphics are already in the map I was like "wat? That's a thing? Proper understanding of the basic inner-workings helps new modders get on track faster.
-We also need a guide for attaching objects/trailers to vehicles.
 What's impossible to do with assembly? What's difficult to do? What's easy to do? What thing will hopefully be possible one day?
